@@ -52,3 +52,9 @@ IEEE Transactions on Automation Science and Engineering, 2025<br>
 IEEE Transactions on Robotics, 2024<br>
 *[Paper](https://ieeexplore.ieee.org/document/10665938) &ensp; [GitHub](https://github.com/mwanggh/An-Exploration-Enhanced-Search-Algorithm-for-Robot-Indoor-Source-Searching)*<br>
 
+## Academic Service
+- Journal Reviewer: IEEE T-RO, IEEE T-ASE, IEEE RA-L
+- Organizing Committee Member & Session Chair: ISCIIA 2026
+
+## Awards and Honors
+- Best Paper Award: IWACIII 2021, 2026
