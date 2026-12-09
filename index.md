@@ -16,9 +16,9 @@ I am a Postdoctoral Researcher in the School of Automation at Beijing Institute 
 
 My research interests lie in <strong>Source Localization</strong>, <strong>Flow Field Reconstruction</strong>, and <strong>Real-to-Sim-to-Field</strong>.
 
-wangmiao@bit.edu.cn
 
-*[GitHub](https://github.com/mwanggh) &ensp; [Google Scholar](https://scholar.google.com/citations?user=9f1eyE4AAAAJ) &ensp; [ORCID](https://orcid.org/0000-0001-7686-1278)*
+
+*[wangmiao@bit.edu.cn](mailto:wangmiao@bit.edu.cn) &ensp; [GitHub](https://github.com/mwanggh) &ensp; [Google Scholar](https://scholar.google.com/citations?user=9f1eyE4AAAAJ) &ensp; [ORCID](https://orcid.org/0000-0001-7686-1278)*
 
 ## Publications
 
@@ -53,8 +53,10 @@ IEEE Transactions on Robotics, 2024<br>
 *[Paper](https://ieeexplore.ieee.org/document/10665938) &ensp; [GitHub](https://github.com/mwanggh/An-Exploration-Enhanced-Search-Algorithm-for-Robot-Indoor-Source-Searching)*<br>
 
 ## Academic Service
+
 - Journal Reviewer: IEEE T-RO, IEEE T-ASE, IEEE RA-L
 - Organizing Committee Member & Session Chair: ISCIIA 2026
 
 ## Awards and Honors
+
 - Best Paper Award: IWACIII 2021, 2026
