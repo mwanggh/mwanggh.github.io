@@ -1,0 +1,38 @@
+<style>
+  /* 让正文里的所有链接默认显示下划线 */
+  .markdown-body a {
+    text-decoration: underline;
+    text-underline-offset: 2px; /* 让下划线稍微往下移一点，不贴着字母，更美观 */
+  }
+  /* 保持页面最顶部的大标题（你的名字）不加下划线 */
+  .markdown-body h1 a {
+    text-decoration: none;
+  }
+</style>
+
+## Publications
+*[Google Scholar](https://scholar.google.com/citations?user=9f1eyE4AAAAJ) [ORCID](https://orcid.org/0000-0001-7686-1278)*
+
+- An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching<br>
+**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
+IEEE Transactions on Robotics, 2024<br>
+
+- A Priority-Based Multi-Robot Search Algorithm for Indoor Source Searching<br>
+**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
+IEEE Transactions on Automation Science and Engineering, 2025<br>
+
+- An Adaptive Robot Search Algorithm for Balancing Exploitation and Exploration in Indoor Intermittent Source Seeking<br>
+**Miao Wang**, Bin Xin, Fang Deng, Chen Chen, Yun Qu<br>
+IEEE Transactions on Industrial Electronics, 2025<br>
+
+- Adaptive Robotic Source Seeking in Vortical Indoor Environments With Sparse Structural Guidance<br>
+Mengjie Jing, Bin Xin, **Miao Wang**, Wenjing Bian<br>
+IEEE Transactions on Automation Science and Engineering, 2026<br>
+
+- Dynamic Mode-Switching Method for Multi-Robot Indoor Intermittent Source Seeking<br>
+**Miao Wang**, Bin Xin, Yi Dong, Zhaofeng Du, Yufan Lu, Yun Qu<br>
+Unmanned Systems, 2026<br>
+
+- From Exploration to Exploitation: A Workflow-Centric Review of Robotic Source Seeking<br>
+**Miao Wang**, Qing Wang, Zhaofeng Du, Yufan Lu, Congrui Yu, Yun Qu, Tao Wen, Bin Xin<br>
+ENGINEERING Information Technology & Electronic Engineering, 2026<br>
