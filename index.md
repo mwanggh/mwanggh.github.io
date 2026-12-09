@@ -10,29 +10,41 @@
   }
 </style>
 
+I am a Postdoctoral Researcher in the School of Automation at Beijing Institute of Technology (BIT). Previously, I received my Ph.D. in Control Science and Engineering (2025) and B.Eng. in Automation (2018) from Beijing Institute of Technology.
+
+My research interests lie in <strong>Source Localization</strong>, <strong>Flow Field Reconstruction</strong>, and <strong>Real-to-Sim-to-Field</strong>.
+
+wangmiao@bit.edu.cn
+
+*[GitHub](https://github.com/mwanggh) &ensp; [Google Scholar](https://scholar.google.com/citations?user=9f1eyE4AAAAJ) &ensp; [ORCID](https://orcid.org/0000-0001-7686-1278)*
+
+## News
+
+None.
+
 ## Publications
-*[Google Scholar](https://scholar.google.com/citations?user=9f1eyE4AAAAJ) [ORCID](https://orcid.org/0000-0001-7686-1278)*
 
-- An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching<br>
-**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
-IEEE Transactions on Robotics, 2024<br>
-
-- A Priority-Based Multi-Robot Search Algorithm for Indoor Source Searching<br>
-**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
-IEEE Transactions on Automation Science and Engineering, 2025<br>
-
-- An Adaptive Robot Search Algorithm for Balancing Exploitation and Exploration in Indoor Intermittent Source Seeking<br>
-**Miao Wang**, Bin Xin, Fang Deng, Chen Chen, Yun Qu<br>
-IEEE Transactions on Industrial Electronics, 2025<br>
-
-- Adaptive Robotic Source Seeking in Vortical Indoor Environments With Sparse Structural Guidance<br>
-Mengjie Jing, Bin Xin, **Miao Wang**, Wenjing Bian<br>
-IEEE Transactions on Automation Science and Engineering, 2026<br>
+- From Exploration to Exploitation: A Workflow-Centric Review of Robotic Source Seeking<br>
+**Miao Wang**, Qing Wang, Zhaofeng Du, Yufan Lu, Congrui Yu, Yun Qu, Tao Wen, Bin Xin<br>
+ENGINEERING Information Technology & Electronic Engineering, 2026<br>
 
 - Dynamic Mode-Switching Method for Multi-Robot Indoor Intermittent Source Seeking<br>
 **Miao Wang**, Bin Xin, Yi Dong, Zhaofeng Du, Yufan Lu, Yun Qu<br>
 Unmanned Systems, 2026<br>
 
-- From Exploration to Exploitation: A Workflow-Centric Review of Robotic Source Seeking<br>
-**Miao Wang**, Qing Wang, Zhaofeng Du, Yufan Lu, Congrui Yu, Yun Qu, Tao Wen, Bin Xin<br>
-ENGINEERING Information Technology & Electronic Engineering, 2026<br>
+- Adaptive Robotic Source Seeking in Vortical Indoor Environments With Sparse Structural Guidance<br>
+Mengjie Jing, Bin Xin, **Miao Wang**, Wenjing Bian<br>
+IEEE Transactions on Automation Science and Engineering, 2026<br>
+
+- An Adaptive Robot Search Algorithm for Balancing Exploitation and Exploration in Indoor Intermittent Source Seeking<br>
+**Miao Wang**, Bin Xin, Fang Deng, Chen Chen, Yun Qu<br>
+IEEE Transactions on Industrial Electronics, 2025<br>
+
+- A Priority-Based Multi-Robot Search Algorithm for Indoor Source Searching<br>
+**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
+IEEE Transactions on Automation Science and Engineering, 2025<br>
+
+- An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching<br>
+**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
+IEEE Transactions on Robotics, 2024<br>
+
