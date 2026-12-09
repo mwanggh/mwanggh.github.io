@@ -10,6 +10,8 @@
   }
 </style>
 
+<img src="pic2_1080.jpg" alt="Miao Wang" style="width: 160px; border-radius: 6px;">
+
 I am a Postdoctoral Researcher in the School of Automation at Beijing Institute of Technology (BIT). Previously, I received my Ph.D. in Control Science and Engineering (2025) and B.Eng. in Automation (2018) from Beijing Institute of Technology.
 
 My research interests lie in <strong>Source Localization</strong>, <strong>Flow Field Reconstruction</strong>, and <strong>Real-to-Sim-to-Field</strong>.
