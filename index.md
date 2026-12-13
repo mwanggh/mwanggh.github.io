@@ -59,4 +59,4 @@ IEEE Transactions on Robotics, 2024<br>
 
 ## Awards and Honors
 
-- Best Paper Award: IWACIII 2021, 2026
+- Best Paper Award: IWACIII 2021
