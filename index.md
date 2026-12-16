@@ -43,7 +43,7 @@ IEEE Transactions on Industrial Electronics, 2025<br>
 - A Priority-Based Multi-Robot Search Algorithm for Indoor Source Searching<br>
 **Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
 IEEE Transactions on Automation Science and Engineering, 2025<br>
-*[Paper](https://ieeexplore.ieee.org/document/10832132) &ensp; [GitHub](https://github.com/mwanggh/A-Priority-Based-Multi-Robot-Search-Algorithm-for-Indoor-Source-Searching) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/SourceSearchingDatasetGADEN) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgztHhSVSIw75q5nmuVUWy5Q)*<br>
+*[Paper](https://ieeexplore.ieee.org/document/10832132) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/SourceSearchingDatasetGADEN) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgztHhSVSIw75q5nmuVUWy5Q) &ensp; [GitHub](https://github.com/mwanggh/A-Priority-Based-Multi-Robot-Search-Algorithm-for-Indoor-Source-Searching)*<br>
 
 - An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching<br>
 **Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
