@@ -50,6 +50,27 @@ IEEE Transactions on Automation Science and Engineering, 2025<br>
 IEEE Transactions on Robotics, 2024<br>
 *[Paper](https://ieeexplore.ieee.org/document/10665938) &ensp; [Code](https://github.com/mwanggh/An-Exploration-Enhanced-Search-Algorithm-for-Robot-Indoor-Source-Searching) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/SourceSearchingDatasetGADEN) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgyuM6CCJAweeEFZcZVbU_J0)*<br>
 
+## Grants
+
+- National Natural Science Foundation of China (NSFC), Young Scientists Fund (Category C)<br>
+Principal Investigator (PI) | Jan. 2027 – Dec. 2029<br>
+
+- China Postdoctoral Science Foundation (CPSF), General Funding (79th Batch)<br>
+Principal Investigator (PI) | Jul. 2026 – Jul. 2028<br>
+
+## Experience
+
+- Postdoctoral Researcher, Intelligent Science and Technology<br>
+Beijing Institute of Technology, Apr. 2025 – Present<br>
+
+## Education
+
+- Ph.D., Control Science and Engineering<br>
+Beijing Institute of Technology, Sept. 2018 – Mar. 2025<br>
+
+- B.Eng., School of Automation<br>
+Beijing Institute of Technology, Sept. 2014 – Jun. 2018<br>
+
 ## Academic Service
 
 - Journal Reviewer: IEEE T-RO, IEEE T-ASE, IEEE RA-L
