@@ -79,3 +79,8 @@ Beijing Institute of Technology, Sept. 2014 – Jun. 2018<br>
 ## Awards and Honors
 
 - Best Paper Award: IWACIII 2021
+
+## Open Source Projects
+
+- [Awesome Source Seeking Papers](https://github.com/mwanggh/Awesome-Source-Seeking-Papers): A curated list of single-robot, multi-robot, and review papers on robotic gas/odor source localization.
+- [Zotero Copy PDF](https://github.com/mwanggh/zotero-copy-pdf): A lightweight Zotero plugin to copy local PDF attachments to the clipboard and paste files directly via Ctrl+V.
