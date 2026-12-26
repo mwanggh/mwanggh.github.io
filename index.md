@@ -20,33 +20,35 @@ My research interests lie in <strong>Source Localization</strong>, <strong>Flow 
 
 ## Publications
 
+\* Corresponding author
+
 - From Exploration to Exploitation: A Workflow-Centric Review of Robotic Source Seeking<br>
-**Miao Wang**, Qing Wang, Zhaofeng Du, Yufan Lu, Congrui Yu, Yun Qu, Tao Wen, Bin Xin<br>
+**Miao Wang\***, Qing Wang, Zhaofeng Du, Yufan Lu, Congrui Yu, Yun Qu, Tao Wen, Bin Xin\*<br>
 ENGINEERING Information Technology & Electronic Engineering, 2026<br>
 *[Paper](https://ieeexplore.ieee.org/document/11793446)*<br>
 
 - Dynamic Mode-Switching Method for Multi-Robot Indoor Intermittent Source Seeking<br>
-**Miao Wang**, Bin Xin, Yi Dong, Zhaofeng Du, Yufan Lu, Yun Qu<br>
+**Miao Wang**, Bin Xin\*, Yi Dong, Zhaofeng Du, Yufan Lu, Yun Qu<br>
 Unmanned Systems, 2026<br>
 *[Paper](https://www.worldscientific.com/doi/10.1142/S2301385028500653) &ensp; [Code](https://github.com/mwanggh/Dynamic-mode-switching-method-for-multi-robot-indoor-intermittent-source-seeking) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/source_searching_dataset_step) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgy4Al-zgk55ttu8cmpcbsuf)*<br>
 
 - Adaptive Robotic Source Seeking in Vortical Indoor Environments With Sparse Structural Guidance<br>
-Mengjie Jing, Bin Xin, **Miao Wang**, Wenjing Bian<br>
+Mengjie Jing, Bin Xin\*, **Miao Wang\***, Wenjing Bian<br>
 IEEE Transactions on Automation Science and Engineering, 2026<br>
 *[Paper](https://ieeexplore.ieee.org/document/11625809)*<br>
 
 - An Adaptive Robot Search Algorithm for Balancing Exploitation and Exploration in Indoor Intermittent Source Seeking<br>
-**Miao Wang**, Bin Xin, Fang Deng, Chen Chen, Yun Qu<br>
+**Miao Wang**, Bin Xin\*, Fang Deng, Chen Chen, Yun Qu<br>
 IEEE Transactions on Industrial Electronics, 2025<br>
 *[Paper](https://ieeexplore.ieee.org/document/11297772) &ensp; [Code](https://github.com/mwanggh/An-adaptive-robot-search-algorithm) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/source_searching_dataset_step) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgw33Rpd_zL4hvRFvQe6sNwo)*<br>
 
 - A Priority-Based Multi-Robot Search Algorithm for Indoor Source Searching<br>
-**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
+**Miao Wang**, Bin Xin\*, Mengjie Jing, Yun Qu<br>
 IEEE Transactions on Automation Science and Engineering, 2025<br>
 *[Paper](https://ieeexplore.ieee.org/document/10832132) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/SourceSearchingDatasetGADEN) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgztHhSVSIw75q5nmuVUWy5Q) &ensp; [GitHub](https://github.com/mwanggh/A-Priority-Based-Multi-Robot-Search-Algorithm-for-Indoor-Source-Searching)*<br>
 
 - An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching<br>
-**Miao Wang**, Bin Xin, Mengjie Jing, Yun Qu<br>
+**Miao Wang**, Bin Xin\*, Mengjie Jing, Yun Qu<br>
 IEEE Transactions on Robotics, 2024<br>
 *[Paper](https://ieeexplore.ieee.org/document/10665938) &ensp; [Code](https://github.com/mwanggh/An-Exploration-Enhanced-Search-Algorithm-for-Robot-Indoor-Source-Searching) &ensp; [Dataset](https://huggingface.co/datasets/WangHaaa/SourceSearchingDatasetGADEN) &ensp; [Videos](https://www.youtube.com/playlist?list=PLZVnusJoltgyuM6CCJAweeEFZcZVbU_J0)*<br>
 
